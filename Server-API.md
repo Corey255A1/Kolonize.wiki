@@ -7,6 +7,7 @@ To get the cell types of all the cells in a region
 * DataType = REGION_INFO
 
 **Packet**
+
 RegionInfo
 * x1 = TopLeft X
 * x2 = BottomRight X
@@ -14,6 +15,7 @@ RegionInfo
 * y2 = BottomRight Y
 
 **Server Response**
+
 Remaining Cells will count down from the total cells that will be sent to 0
 **Header**
 * PacketType = REQUESTED
