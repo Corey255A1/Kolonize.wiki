@@ -31,13 +31,13 @@ CellInfo
 
 
 ## Constants
-PacketTypes  
+**PacketTypes  **
         REQUEST = 0  
 	REQUESTED = 1  
 	SET = 2  
 	UPDATE =3  
 	
-DataTypes  
+**DataTypes  **
 	WORLD_INFO = 0  
 	REGION_INFO = 1  
 	CELL_INFO = 2  
@@ -45,7 +45,7 @@ DataTypes
 	PLAYER_CONTROL = 4  
 	OBJECT_INFO = 5  
 
-WorldConstants  
+**WorldConstants  **
 	byte SPACE = 0  
 	byte WATER = 1  
 	byte SAND = 2  
@@ -55,30 +55,30 @@ WorldConstants
 	byte ICE = 6  
 
 ## Packet Layouts
-Header  
+**Header  **
 	byte packetType  
 	byte dataType  
 
-WorldInfo  
+**WorldInfo  **
 	Header header  
 	int width  
 	int height  
 
-CellInfo  
+**CellInfo  **
 	Header header  
 	int remainingCells  
 	byte cellType  
 	int x  
 	int y  
 
-RegionInfo  
+**RegionInfo  **
 	Header header  
 	int x1  
 	int x2  
 	int y1  
 	int y2  
 
-ObjectInfo  
+**ObjectInfo  **
 	Header header  
 	char[32] id  
 	int objecttype  
@@ -87,7 +87,7 @@ ObjectInfo
 	float vx  
 	float vy  
 
-PlayerInfo  
+**PlayerInfo  **
 	Header header  
 	char[32] id  
 	char[32] key  
@@ -96,7 +96,7 @@ PlayerInfo
 	float vx  
 	float vy  
 		
-PlayerControl  
+**PlayerControl  **
 	Header header  
 	char[32] id  
 	char[32] key  
