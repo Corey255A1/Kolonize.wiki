@@ -59,26 +59,26 @@ CellInfo
 	byte packetType  
 	byte dataType  
 
-**WorldInfo  **
+**WorldInfo**
 	Header header  
 	int width  
 	int height  
 
-**CellInfo  **
+**CellInfo**
 	Header header  
 	int remainingCells  
 	byte cellType  
 	int x  
 	int y  
 
-**RegionInfo  **
+**RegionInfo**
 	Header header  
 	int x1  
 	int x2  
 	int y1  
 	int y2  
 
-**ObjectInfo  **
+**ObjectInfo**
 	Header header  
 	char[32] id  
 	int objecttype  
@@ -87,7 +87,7 @@ CellInfo
 	float vx  
 	float vy  
 
-**PlayerInfo  **
+**PlayerInfo**
 	Header header  
 	char[32] id  
 	char[32] key  
@@ -96,7 +96,7 @@ CellInfo
 	float vx  
 	float vy  
 		
-**PlayerControl  **
+**PlayerControl**
 	Header header  
 	char[32] id  
 	char[32] key  
