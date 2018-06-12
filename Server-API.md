@@ -31,8 +31,8 @@ CellInfo
 
 
 ## Constants
-PacketTypes </br>
-	REQUEST = 0
+PacketTypes
+<br>	REQUEST = 0
 	REQUESTED = 1
 	SET = 2
 	UPDATE =3
