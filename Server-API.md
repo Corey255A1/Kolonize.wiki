@@ -31,77 +31,77 @@ CellInfo
 
 
 ## Constants
-PacketTypes
-<br>	REQUEST = 0
-	REQUESTED = 1
-	SET = 2
-	UPDATE =3
+PacketTypes  
+        REQUEST = 0  
+	REQUESTED = 1  
+	SET = 2  
+	UPDATE =3  
 	
-DataTypes
-	WORLD_INFO = 0
-	REGION_INFO = 1
-	CELL_INFO = 2
-	PLAYER_INFO = 3
-	PLAYER_CONTROL = 4
-	OBJECT_INFO = 5
+DataTypes  
+	WORLD_INFO = 0  
+	REGION_INFO = 1  
+	CELL_INFO = 2  
+	PLAYER_INFO = 3  
+	PLAYER_CONTROL = 4  
+	OBJECT_INFO = 5  
 
-WorldConstants
-	byte SPACE = 0
-	byte WATER = 1
-	byte SAND = 2
-	byte DIRT = 3
-	byte ROCK = 4
-	byte LAVA = 5
-	byte ICE = 6
+WorldConstants  
+	byte SPACE = 0  
+	byte WATER = 1  
+	byte SAND = 2  
+	byte DIRT = 3  
+	byte ROCK = 4  
+	byte LAVA = 5  
+	byte ICE = 6  
 
 ## Packet Layouts
-Header
-	byte packetType
-	byte dataType
+Header  
+	byte packetType  
+	byte dataType  
 
-WorldInfo
-	Header header
-	int width
-	int height
+WorldInfo  
+	Header header  
+	int width  
+	int height  
 
-CellInfo
-	Header header
-	int remainingCells
-	byte cellType
-	int x
-	int y
+CellInfo  
+	Header header  
+	int remainingCells  
+	byte cellType  
+	int x  
+	int y  
 
-RegionInfo
-	Header header
-	int x1
-	int x2
-	int y1
-	int y2
+RegionInfo  
+	Header header  
+	int x1  
+	int x2  
+	int y1  
+	int y2  
 
-ObjectInfo
-	Header header
-	char[32] id
-	int objecttype
-	int x
-	int y
-	float vx
-	float vy
+ObjectInfo  
+	Header header  
+	char[32] id  
+	int objecttype  
+	int x  
+	int y  
+	float vx  
+	float vy  
 
-PlayerInfo
-	public Header header;
-	public string id;
-	public string key;
-	public int x;
-	public int y;
-	public float vx;
-	public float vy;
+PlayerInfo  
+	Header header  
+	char[32] id  
+	char[32] key  
+	int x  
+	int y  
+	float vx  
+	float vy  
 		
-PlayerControl
-	Header header
-	char[32] id
-	char[32] key
-	int direction
-	int paces
+PlayerControl  
+	Header header  
+	char[32] id  
+	char[32] key  
+	int direction  
+	int paces  
 
 
 
