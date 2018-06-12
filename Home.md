@@ -1,2 +1,5 @@
 Kolonize is meant to be a simple, fun, multiplayer game. The idea is to explore the mechanics of persistent mmo style games.
 
+6/12/2018:
+This shows three clients connected to the server, each client can see other players (the red squares) Your player represented by the blue square
+![](https://github.com/Corey255A1/Kolonize/blob/master/Wiki/KolonizeClients.JPG)
