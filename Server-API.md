@@ -1,9 +1,11 @@
 ## Packet Protocol
 ### Examples
 To get the cell types of all the cells in a region
+
 **Header**
 * PacketType = REQUEST
 * DataType = REGION_INFO
+
 **Packet**
 RegionInfo
 * x1 = TopLeft X
