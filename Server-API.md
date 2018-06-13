@@ -21,8 +21,8 @@ Remaining Cells will count down from the total cells that will be sent to 0
 **Header**
 * PacketType = REQUESTED
 * DataType = CELL_INFO
-**Packet**
 
+**Packet**  
 CellInfo
 * remainingCells = N-Number of Cells Sent
 * cellType = WorldConstant
