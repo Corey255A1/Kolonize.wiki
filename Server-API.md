@@ -6,9 +6,7 @@ To get the cell types of all the cells in a region
 * PacketType = REQUEST
 * DataType = REGION_INFO
 
-**Packet**
-
-RegionInfo
+**Packet** RegionInfo  
 * x1 = TopLeft X
 * x2 = BottomRight X
 * y1 = TopLeft Y
